@@ -1,0 +1,16 @@
+/bin/
+/dist/
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+
+# Built binaries (local dev artifacts)
+/aardwolf
+/ui_only
+/bt_hello
+
+# Local client state
+/con.log
